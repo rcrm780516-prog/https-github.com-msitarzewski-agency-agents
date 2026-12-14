@@ -13,7 +13,7 @@ Quedan dos datos pendientes, marcados abajo.
 | Auge | Gemmae Tollocan | Av. Paseo Tollocan 2533-MZ 019, Delegación Santa María Totoltepec, 50246 Toluca | 729 103 5618 |
 | Metepec | Gemmae Metepec | Priv. Melchor Ocampo 139, esquina Pedro Ascencio, Médica San Patricio, 52140 Metepec | 729 922 9098 |
 | Zinacantepec | GEMMAE Ginecólogos Zinacantepec | Av. 16 de Septiembre 307, Plaza Paloma, San Miguel Zinacantepec, 51354 | 729 738 2883 |
-| Calimaya | **[POR CONFIRMAR]** | Av. Calimaya km 2.5, Plaza Calimaya, Torre 2, planta alta, local 17, Calimaya, 52220 | **[POR CONFIRMAR]** |
+| Calimaya | **[POR CONFIRMAR]** | Av. Calimaya km 2.5, Plaza Calimaya, Torre 2, planta alta, local 17, Calimaya, 52220 | 55 1306 6623 |
 
 El schema `MedicalClinic` de cada página declara el nombre de la **ficha de
 Google** en `name` y el comercial en `alternateName`, para que el NAP coincida
@@ -51,18 +51,29 @@ Entran al texto visible y al `openingHours` del schema de cada sede.
 ### Pendiente — la sede de Calimaya
 
 Entró al sitio con la dirección que proporcionó GEMMAE y con las coordenadas
-que venían en el enlace de mapa de su Facebook (19.19301, -99.58456). Faltan
-tres datos y cada uno cuesta citas:
+que venían en el enlace de mapa de su Facebook (19.19301, -99.58456).
+
+**Teléfono y WhatsApp:** 55 1306 6623. Es el mismo número que usaba la unidad
+de Santa Fé, que GEMMAE conservó al abrir en Calimaya. Ya alimenta la fila de
+contacto, el enlace de llamada, el botón flotante y la barra móvil de esta
+sede.
+
+**Ficha de Google:** https://share.google/TP1Y5l4VztPpTxscj — enlazada desde la
+página y declarada en el `sameAs` del schema.
+
+Queda pendiente:
 
 | Dato | Efecto mientras falte |
 |---|---|
-| **Teléfono** | La fila desaparece de la página y los botones de WhatsApp y de llamada marcan el número de la matriz. Una paciente de Calimaya que quiera llamar a su sede acaba en Toluca. |
-| **Horario** | La fila desaparece. Google no puede mostrar "abierto ahora" para esta unidad, que es el filtro con el que se busca una consulta el mismo día. |
-| **Ficha de Google Business** | Sin ficha, la sede no aparece en el mapa ni en "ginecólogo cerca de mí". Es el dato con más impacto de los tres: el sitio ya está listo para enlazarla en cuanto exista. |
+| **Horario** | La fila desaparece de la página y el schema no declara `openingHours`. Google no puede mostrar "abierto ahora" para esta unidad, que es el filtro con el que se busca una consulta el mismo día. |
+| **Nombre exacto de la ficha de Google** | El schema publica "GEMMAE Calimaya". Si la ficha usa otro nombre, hay que cargarlo en `gbpName` para que el NAP coincida carácter por carácter, como ya se hizo con las otras cuatro sedes. |
+| **Colonia o fraccionamiento** | Si la dirección oficial lo lleva. Hoy el NAP se publica con la referencia de Plaza Calimaya, que es lo que GEMMAE entregó. |
 
-También falta el nombre de la colonia o fraccionamiento, si la dirección
-oficial lo lleva: hoy el NAP se publica con la referencia de Plaza Calimaya,
-que es lo que GEMMAE entregó.
+> **Un detalle del teléfono.** 55 1306 6623 tiene lada de Ciudad de México y la
+> clínica está en el Estado de México. Funciona igual, pero para una paciente
+> de Calimaya un número con lada 722 o 729 se lee como "de aquí". Si en algún
+> momento se contrata uno local, conviene cambiarlo **primero en la ficha de
+> Google** y después en el sitio, para que el NAP no se desincronice.
 
 Servicios cargados, según lo indicado por GEMMAE: consulta ginecológica,
 revisión preventiva con papanicolau, consulta y control de embarazo, y

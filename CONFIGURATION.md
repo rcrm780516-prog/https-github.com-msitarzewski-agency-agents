@@ -150,7 +150,7 @@ Cada sede ya está enlazada a su perfil de Google Business (campo
 | `auge.md` | Toluca | "GEMMAE Ginecólogos" |
 | `metepec.md` | Metepec | "Gemmae Metepec" |
 | `zinacantepec.md` | Zinacantepec | "GEMMAE ginecólogos zinacantepec" |
-| `calimaya.md` | Calimaya, Estado de México | **[POR CONFIRMAR]** |
+| `calimaya.md` | Calimaya, Estado de México | **[POR CONFIRMAR]** (nombre exacto de la ficha) |
 
 **Atención al NAP:** el nombre del sitio y el de la ficha no coinciden en dos
 casos ("GEMMAE Toluca" vs "Gemmae tollocan"; "GEMMAE Auge" vs "GEMMAE

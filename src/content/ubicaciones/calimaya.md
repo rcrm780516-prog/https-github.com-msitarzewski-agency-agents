@@ -14,8 +14,9 @@ address:
   city: "Calimaya"
   state: "Estado de México"
   postalCode: "52220"
-phone: "[POR CONFIRMAR]"
-whatsapp: ""
+phone: "55 1306 6623"
+phoneHref: "+525513066623"
+whatsapp: "525513066623"
 hours:
   - days: "Lunes a viernes"
     time: "[POR CONFIRMAR]"
@@ -25,7 +26,7 @@ geo:
   lng: -99.58456
 mapEmbed: "https://www.google.com/maps?q=Plaza%20Calimaya%2C%20Av.%20Calimaya%20km%202.5%2C%20Calimaya%2C%2052220%2C%20Estado%20de%20M%C3%A9xico&output=embed"
 mapLink: "https://www.google.com/maps/search/?api=1&query=Plaza%20Calimaya%2C%20Av.%20Calimaya%20km%202.5%2C%20Calimaya%2C%2052220%2C%20Estado%20de%20M%C3%A9xico"
-googleBusinessUrl: ""
+googleBusinessUrl: "https://share.google/TP1Y5l4VztPpTxscj"
 intro: "Calimaya creció en pocos años con desarrollos residenciales que trajeron miles de familias al sur del Valle de Toluca, mientras la consulta de especialidad siguió concentrada en Metepec y Toluca. Para una revisión de rutina o un ultrasonido de control, el traslado acaba siendo el motivo real por el que la cita se posterga. Esta sede acerca a Plaza Calimaya lo que se necesita con más frecuencia —consulta ginecológica, revisión preventiva con papanicolau, control de embarazo y ultrasonido—, con el mismo expediente y el mismo criterio clínico que el resto de la red GEMMAE."
 directions:
   - "En Plaza Calimaya, sobre la avenida Calimaya en el km 2.5: Torre 2, planta alta, local 17."
